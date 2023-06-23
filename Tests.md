@@ -1,0 +1,3 @@
+| Name | Description | Link |
+| --- | --- | --- |
+| Test-IPAddress | returns a boolean based on whether the given string is a valid IP-Address | [Link](https://github.com/Hope-IT-Works/ps-tools/blob/master/src/Tests/Test-IPAddress.ps1) |
